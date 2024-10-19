@@ -7,5 +7,5 @@
 ## For addresses
 ***
 
-### Click on the search icon to find specific addresses(e.g. to find what is sold in the Balogun market section then hover on the circled point to get the items sold there.).
+### Click on the search icon to find specific addresses(e.g. John Street, Lagos ).
 
